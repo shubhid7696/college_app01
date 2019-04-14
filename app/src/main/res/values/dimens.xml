@@ -1,0 +1,29 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+
+    <!-- text sizes -->
+    <dimen name="textTitleLarge">20dp</dimen>
+    <dimen name="textTitleSmall">18dp</dimen>
+
+    <dimen name="textSubTitleLarge">16dp</dimen>
+    <dimen name="textSubTitleSmall">14dp</dimen>
+
+    <dimen name="textParagraphLarge">16dp</dimen>
+    <dimen name="textParagraphSmall">14dp</dimen>
+
+    <dimen name="textInputs">16dp</dimen>
+    <dimen name="textListTiles">14dp</dimen>
+    <dimen name="textButton">14dp</dimen>
+    <dimen name="textButtonSmall">12dp</dimen>
+    <dimen name="minStroke">2dp</dimen>
+
+    <!-- margin's -->
+    <dimen name="margin_4dp">4dp</dimen>
+    <dimen name="margin_8dp">8dp</dimen>
+    <dimen name="margin_16dp">16dp</dimen>
+    <dimen name="margin_20dp">20dp</dimen>
+    <dimen name="margin_24dp">24dp</dimen>
+
+</resources>

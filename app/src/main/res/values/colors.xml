@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#f44336</color>
+    <color name="colorPrimaryDark">#ba000d</color>
+    <color name="colorAccent">#ff6659</color>
+
+    <color name="primaryColor">#f44336</color>
+    <color name="primaryLightColor">#ff7961</color>
+    <color name="primaryDarkColor">#ba000d</color>
+    <color name="secondaryColor">#d32f2f</color>
+    <color name="secondaryLightColor">#ff6659</color>
+    <color name="secondaryDarkColor">#9a0007</color>
+    <color name="primaryTextColor">#000000</color>
+    <color name="secondaryTextColor">#ffffff</color>
+
+    <color name="colorRed">#FF0000</color>colorRed
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorBlack">#000000</color>
+
+    <color name="colorGradientLightBlack">#B3292727</color>
+
+    <color name="colorLightBlack">#292727</color>
+    <color name="colorGrey">#ACA8A8</color>
+    <color name="colorWhiteBlur">#66FFFFFF</color>
+    <color name="colorWhatsApp">#25D366</color>
+
+    <!--  BACKGROUND COLORS  -->
+    <color name="bg_color1">#292727</color>
+</resources>
