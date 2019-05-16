@@ -5,6 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".login_signUp.LoginSignUpActivity"
-    android:id="@+id/login_signup_container">
+    android:id="@+id/login_signup_container"
+    android:background="@color/bg_color1">
 
 </androidx.constraintlayout.widget.ConstraintLayout>

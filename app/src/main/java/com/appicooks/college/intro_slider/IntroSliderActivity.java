@@ -64,7 +64,7 @@ public class IntroSliderActivity extends AppCompatActivity {
                     break;
 
                 case R.id.next_chip:
-                    //TODO: change current item size check condition with array list of images or titles.
+                    //TODO: change current item size check condition with array list of slide_5 or titles.
                     //to be displayed in slider screen.
                     int currentItem = mViewPager.getCurrentItem();
                     if (currentItem<=3){

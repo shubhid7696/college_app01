@@ -10,12 +10,16 @@ import android.widget.TextView;
 import com.appicooks.college.R;
 import com.appicooks.college.intro_slider.IntroSliderActivity;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewpager.widget.PagerAdapter;
 
 public class ViewPagerAdapter extends PagerAdapter {
 
+    int images[] = {R.drawable.slide_1,R.drawable.slide_3,R.drawable.slide_5,R.drawable.slide_1,R.drawable.slide_3};
     @NonNull
     @Override
     public Object instantiateItem(@NonNull ViewGroup parent, int position) {
@@ -25,7 +29,7 @@ public class ViewPagerAdapter extends PagerAdapter {
         TextView title_text = view.findViewById(R.id.onBoarding_title);
 
         //TODO : update it when you put actual data.
-        //img.setImageResource();
+        img.setImageResource(images[position]);
         //title_text.setText();
 
         parent.addView(view);

@@ -27,7 +27,6 @@ public class LoginSignUpActivity extends AppCompatActivity {
         setContentView(R.layout.activity_login_sign_up);
 
         instance = this;
-
         loadFragment(new LoginFragment(),getString(R.string.log_in_Frag));
     }
 
